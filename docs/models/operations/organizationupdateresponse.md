@@ -7,7 +7,7 @@
 
 ```typescript
 const value: operations.OrganizationUpdateResponseBody = {
-  createdAt: new Date("2024-02-07T16:20:44.645Z"),
+  createdAt: new Date("2026-02-07T07:31:40.444Z"),
   id: "<id>",
   logo: "<value>",
   metadata: "<value>",
