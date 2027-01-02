@@ -8,7 +8,7 @@ Successful response
 import { OrganizationOneResponseBody } from "dokploy-sdk/models/operations";
 
 let value: OrganizationOneResponseBody = {
-  createdAt: new Date("2024-07-01T12:56:12.822Z"),
+  createdAt: new Date("2026-07-02T00:56:49.161Z"),
   id: "<id>",
   logo: null,
   metadata: "<value>",

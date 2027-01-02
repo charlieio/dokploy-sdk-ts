@@ -8,7 +8,7 @@ Successful response
 import { OrganizationDeleteResponseBody } from "dokploy-sdk/models/operations";
 
 let value: OrganizationDeleteResponseBody = {
-  createdAt: new Date("2023-08-10T09:57:21.766Z"),
+  createdAt: new Date("2025-08-10T05:06:27.166Z"),
   id: "<id>",
   logo: "<value>",
   metadata: "<value>",
